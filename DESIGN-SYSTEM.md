@@ -66,7 +66,7 @@ Premium / 3D building blocks used here (all still):
 | Stats band | Huge number with gradient, cards on dark | not used (no claims) |
 | Pricing builder | Step 1 service type, step 2 team size, step 3 add-ons, live summary card on dark | `/pricing/` quote builder |
 | FAQ | Rows with hairline dividers, + / × toggle, first open | `.faq` |
-| Demo form | White card, 4 fields (name, business, phone, email), full-width button, privacy line with lock | `.form-card` |
+| Demo form | White card, 4 fields (name, business, phone, email) and the "I am not a robot" box, no codes and no highlighted note (NYMO, 31 December 2026), full-width button, privacy line with lock | `.form-card` |
 | Final CTA | Dark band, H2 left, buttons right | `.cta-band` |
 | Footer | Dark, logo + strapline, link columns, NYMO family chips, assurance chips, legal links | `.ftr` |
 | Motion | Scroll reveal (fade + 24px rise), staggered children, hero rise-in, everything visible after 3.5s if JS fails | `.reveal` |
